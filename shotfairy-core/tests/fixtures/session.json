@@ -1,0 +1,67 @@
+{
+  "id": "d9c19448-c7ad-4d3c-85a5-8273c18976a3",
+  "schemaVersion": 1,
+  "createdAtUtc": "2026-10-19T09:20:05.9440402+00:00",
+  "modifiedAtUtc": "2026-10-19T09:20:59.4016577+00:00",
+  "revision": 2,
+  "globalNote": "",
+  "selectedTargetProfileId": "codex-desktop",
+  "captures": [
+    {
+      "id": "128de93a-d4d3-43a1-b020-7c5d3573e05b",
+      "sourceImagePath": "source\\128de93ad4d343a1b0207c5d3573e05b.png",
+      "pixelWidth": 636,
+      "pixelHeight": 552,
+      "dpiX": 96,
+      "dpiY": 96,
+      "title": "",
+      "note": "",
+      "annotations": [],
+      "sent": false,
+      "kind": "region",
+      "monitorCount": 0
+    },
+    {
+      "id": "d929006d-ce84-42e3-8491-43a3a525a48c",
+      "sourceImagePath": "source\\d929006dce8442e3849143a3a525a48c.png",
+      "pixelWidth": 455,
+      "pixelHeight": 476,
+      "dpiX": 96,
+      "dpiY": 96,
+      "title": "",
+      "note": "",
+      "annotations": [
+        {
+          "id": "17380f93-da9d-4f82-9293-521c40d8539a",
+          "kind": "arrow",
+          "points": [
+            {
+              "x": 0.4835164835164835,
+              "y": 0.5777310924369747
+            },
+            {
+              "x": 0.8175824175824176,
+              "y": 0.9159663865546218
+            }
+          ],
+          "strokeColor": "#FFFF3B30",
+          "thickness": 4,
+          "text": "",
+          "note": "fewfew",
+          "parentAnnotationId": null,
+          "arrowStyle": "straight",
+          "noteOffset": null,
+          "shape": "rectangle",
+          "fill": "none",
+          "lineStyle": "solid",
+          "fillColor": null,
+          "fontSize": 20,
+          "pathSegments": []
+        }
+      ],
+      "sent": false,
+      "kind": "region",
+      "monitorCount": 0
+    }
+  ]
+}

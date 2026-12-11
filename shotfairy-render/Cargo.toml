@@ -1,0 +1,17 @@
+[package]
+name = "shotfairy-render"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "ShotFairy annotation rendering (export PNG and editor canvas) on tiny-skia"
+
+[dependencies]
+shotfairy-core.workspace = true
+shotfairy-infra.workspace = true
+uuid.workspace = true
+tiny-skia = "0.11"
+ab_glyph = "0.2"
+png = "0.17"
+
+[dev-dependencies]
+serde_json.workspace = true

@@ -1,0 +1,50 @@
+# Rust build artifacts (keep Cargo.lock for reproducible application builds)
+target/
+
+# Windows executables
+*.[eE][xX][eE]
+
+# .NET build artifacts
+[Bb]in/
+[Oo]bj/
+TestResults/
+*.user
+*.suo
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local IDE settings
+.vs/
+.idea/
+.vscode/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+!.env.*.example
+.aws/
+*.pfx
+*.p12
+*.key
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+~$*
+
+# Operating system metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local planning reports
+.superpowers/

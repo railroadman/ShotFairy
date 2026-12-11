@@ -1,0 +1,30 @@
+[package]
+name = "shotfairy-app"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "ShotFairy desktop application"
+
+[lib]
+name = "shotfairy_app"
+path = "src/lib.rs"
+
+[[bin]]
+name = "shotfairy"
+path = "src/main.rs"
+
+[dependencies]
+shotfairy-core.workspace = true
+shotfairy-infra.workspace = true
+shotfairy-win.workspace = true
+shotfairy-render.workspace = true
+uuid.workspace = true
+chrono.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+eframe = { version = "0.31", default-features = false, features = ["default_fonts", "glow", "accesskit"] }
+raw-window-handle = "0.6"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "bmp", "gif", "tiff", "ico", "webp"] }
+
+[dev-dependencies]
+tempfile = "3"
